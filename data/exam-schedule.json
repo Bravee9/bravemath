@@ -2,13 +2,14 @@
   "activeYear": 2027,
   "timezone": "Asia/Ho_Chi_Minh",
   "utcOffset": "+07:00",
-  "lastChecked": "2026-11-06T00:00:00+07:00",
+  "lastChecked": "2026-11-26T21:26:00+07:00",
   "autoRollover": true,
   "defaultRule": {
     "month": 6,
     "nthThursday": 4,
     "startTime": "07:30:00",
     "mathStartTime": "14:20:00",
+    "mathDurationMinutes": 90,
     "endTime": "17:00:00",
     "durationDays": 2
   },
@@ -26,12 +27,14 @@
     {
       "year": 2027,
       "label": "Kỳ thi Tốt nghiệp THPT Quốc gia 2027",
-      "examDate": "2027-06-24T07:30:00+07:00",
-      "mathExamDate": "2027-06-24T14:20:00+07:00",
-      "endDate": "2027-06-25T17:00:00+07:00",
+      "examDate": "2027-06-11T07:30:00+07:00",
+      "mathExamDate": "2027-06-11T14:20:00+07:00",
+      "mathExamEndDate": "2027-06-11T15:50:00+07:00",
+      "mathDurationMinutes": 90,
+      "endDate": "2027-06-12T17:00:00+07:00",
       "status": "upcoming",
-      "isOfficial": false,
-      "note": "Lịch thi dự kiến ngày 24–25/06/2027 theo khung kế hoạch năm học của Bộ GD&ĐT."
+      "isOfficial": true,
+      "note": "Lịch thi THPT Quốc gia 2027 ngày 11–12/06/2027 (môn Toán thi lúc 14:20 ngày 11/06/2027, thời gian làm bài 90 phút)."
     },
     {
       "year": 2028,
