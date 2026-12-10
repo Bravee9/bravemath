@@ -88,10 +88,16 @@ export function downloadDocument(driveId, filename) {
 }
 
 /**
- * Open document preview in new tab via Google Drive viewer.
+ * Open a local preview or the Google Drive viewer.
  * @param {string} driveId - Google Drive File ID
+ * @param {string} [previewPath] - Path relative to the catalog base URL
  */
-export function previewDocument(driveId) {
+export function previewDocument(driveId, previewPath) {
+    if (previewPath) {
+        window.location.assign(`${import.meta.env.BASE_URL}${previewPath}`);
+        return;
+    }
+
     if (!isValidDriveId(driveId)) {
         console.error('Invalid Drive ID format:', driveId);
         alert('ID tài liệu không hợp lệ. Vui lòng thử lại.');

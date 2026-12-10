@@ -65,10 +65,11 @@ function createDocumentCard(doc) {
     const safeTitle = escapeHtml(doc.title);
     const safeDescription = escapeHtml(doc.description || 'Chưa có mô tả cho tài liệu này.');
     const hasFile = Boolean(doc.driveId && doc.driveId !== 'YOUR_GOOGLE_DRIVE_FILE_ID_HERE');
+    const hasPreview = Boolean(doc.previewPath) || hasFile;
     const isBookmarked = getBookmarks().includes(doc.driveId);
 
     card.innerHTML = `
-        <button class="card-thumbnail-button" type="button" aria-label="Xem trước ${safeTitle}" ${hasFile ? '' : 'disabled'}>
+        <button class="card-thumbnail-button" type="button" aria-label="Xem trước ${safeTitle}" ${hasPreview ? '' : 'disabled'}>
             <img src="${escapeHtml(thumbnail)}" alt="Bìa tài liệu ${safeTitle}" class="card-thumbnail" loading="lazy">
         </button>
         <div class="card-body">
@@ -89,14 +90,14 @@ function createDocumentCard(doc) {
             <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linejoin="round" d="M6 4h12v17l-6-3-6 3V4Z"/></svg>
         </button>
         <div class="card-actions">
-            <button type="button" class="btn-primary preview-btn" ${hasFile ? '' : 'disabled'}>Xem trước</button>
+            <button type="button" class="btn-primary preview-btn" ${hasPreview ? '' : 'disabled'}>Xem trước</button>
             <button type="button" class="btn-secondary download-btn" ${hasFile ? '' : 'disabled'}>Tải PDF</button>
         </div>`;
 
     const image = card.querySelector('.card-thumbnail');
     image.addEventListener('error', () => { image.src = fallbackImg; }, { once: true });
 
-    const openPreview = () => { if (hasFile) previewDocument(doc.driveId); };
+    const openPreview = () => { if (hasPreview) previewDocument(doc.driveId, doc.previewPath); };
     card.querySelector('.card-thumbnail-button')?.addEventListener('click', openPreview);
     card.querySelector('.preview-btn')?.addEventListener('click', openPreview);
     card.querySelector('.download-btn')?.addEventListener('click', async () => {
@@ -141,7 +142,7 @@ function renderBookmarkedDocuments() {
         button.type = 'button';
         button.className = 'bookmarked-item';
         button.innerHTML = `<img src="${escapeHtml(doc.thumbnail || fallbackImg)}" alt=""><span><span class="bookmarked-item-title">${escapeHtml(doc.title)}</span><span class="bookmarked-item-meta">${Number(doc.pages) || 0} trang · ${escapeHtml(doc.fileSize || '')}</span></span>`;
-        button.addEventListener('click', () => previewDocument(doc.driveId));
+        button.addEventListener('click', () => previewDocument(doc.driveId, doc.previewPath));
         return button;
     }));
 }
