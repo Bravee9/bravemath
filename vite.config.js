@@ -20,7 +20,8 @@ export default defineConfig({
         about: resolve(__dirname, 'about.html'),
         howtouse: resolve(__dirname, 'how-to-use.html'),
         contact: resolve(__dirname, 'contact.html'),
-        oxyz: resolve(__dirname, 'hoc-lieu/oxyz/index.html')
+        oxyz: resolve(__dirname, 'hoc-lieu/oxyz/index.html'),
+        document: resolve(__dirname, 'hoc-lieu/doc/index.html')
       }
     }
   },

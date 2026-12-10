@@ -17,10 +17,11 @@
         "to-hop"
       ],
       "fileSize": "255.4 KB",
-      "pages": 5,
+      "pages": 23,
       "uploadDate": "28/12/2025",
       "author": "Bùi Quang Chiến",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1LVkS0ctxyT_ydVwVmHY7IWY4EL71o1NM&sz=w800"
+      "thumbnail": "https://drive.google.com/thumbnail?id=1LVkS0ctxyT_ydVwVmHY7IWY4EL71o1NM&sz=w800",
+      "previewPath": "hoc-lieu/doc/?id=doc-001"
     },
     {
       "id": "doc-002",
@@ -38,10 +39,11 @@
         "tomtat"
       ],
       "fileSize": "773.5 KB",
-      "pages": 16,
+      "pages": 47,
       "uploadDate": "28/12/2025",
       "author": "Bùi Quang Chiến",
-      "thumbnail": "https://drive.google.com/thumbnail?id=19-aYjiEcgHn5uPobkBwJmWzSC7jBxx1w&sz=w800"
+      "thumbnail": "https://drive.google.com/thumbnail?id=19-aYjiEcgHn5uPobkBwJmWzSC7jBxx1w&sz=w800",
+      "previewPath": "hoc-lieu/doc/?id=doc-002"
     },
     {
       "id": "doc-003",
@@ -59,10 +61,11 @@
         "daihoc"
       ],
       "fileSize": "40.7 KB",
-      "pages": 7,
+      "pages": 5,
       "uploadDate": "29/12/2025",
       "author": "Bùi Quang Chiến",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1vy0_N6-G-Ha2lNGA0dwtzKqInwGAEs0W&sz=w800"
+      "thumbnail": "https://drive.google.com/thumbnail?id=1vy0_N6-G-Ha2lNGA0dwtzKqInwGAEs0W&sz=w800",
+      "previewPath": "hoc-lieu/doc/?id=doc-003"
     },
     {
       "id": "doc-004",
@@ -82,46 +85,8 @@
       "pages": 13,
       "uploadDate": "29/12/2025",
       "author": "Bùi Quang Chiến",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1pLrr0cVOnbPsrY_IGKTE0N9fR0mlXKEf&sz=w800"
-    },
-    {
-      "id": "doc-005",
-      "title": "Bài tập Giải tích 1",
-      "subject": "toan",
-      "level": "daihoc",
-      "category": "bai-tap",
-      "slug": "bai-tap-giai-tich-1",
-      "driveId": "1sZQLReaFcVOOqscefW0TcYmqT8WGhVOp",
-      "description": "Bài tập và lý thuyết (có lời giải) môn Giải tích 1",
-      "tags": [
-        "giai-tich",
-        "dai-hoc",
-        "luyenn-tap-giai-tich"
-      ],
-      "fileSize": "1.4 MB",
-      "pages": 28,
-      "uploadDate": "30/12/2025",
-      "author": "Không rõ",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1sZQLReaFcVOOqscefW0TcYmqT8WGhVOp&sz=w800"
-    },
-    {
-      "id": "doc-006",
-      "title": "Công thức Leibnitz và bài tập (Eureka-Uni)",
-      "subject": "toan",
-      "level": "daihoc",
-      "category": "bai-tap",
-      "slug": "cong-thuc-leibnitz-va-bai-tap-eureka-uni",
-      "driveId": "1e2xWILhDxT22J7iI8ne72mVixETbjmzv",
-      "description": "Bài tập và công thức Leibnitz cho Giải tích 1",
-      "tags": [
-        "giai-tich",
-        "leibnitz"
-      ],
-      "fileSize": "384.1 KB",
-      "pages": 5,
-      "uploadDate": "30/12/2025",
-      "author": "Eureka-Uni",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1e2xWILhDxT22J7iI8ne72mVixETbjmzv&sz=w800"
+      "thumbnail": "https://drive.google.com/thumbnail?id=1pLrr0cVOnbPsrY_IGKTE0N9fR0mlXKEf&sz=w800",
+      "previewPath": "hoc-lieu/doc/?id=doc-004"
     },
     {
       "id": "doc-007",
@@ -141,7 +106,8 @@
       "pages": 259,
       "uploadDate": "30/12/2025",
       "author": "Bùi Quang Chiến",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1eBlQ8Ld1KtKXUsqIEpvy1naPWzFFB7_b&sz=w800"
+      "thumbnail": "https://drive.google.com/thumbnail?id=1eBlQ8Ld1KtKXUsqIEpvy1naPWzFFB7_b&sz=w800",
+      "previewPath": "hoc-lieu/doc/?id=doc-007"
     },
     {
       "id": "doc-008",
@@ -164,51 +130,8 @@
       "pages": 259,
       "uploadDate": "30/12/2025",
       "author": "Bùi Quang Chiến",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1qdMH2Ou4av_2u8za7RC3YsXaaepmTmSr&sz=w800"
-    },
-    {
-      "id": "doc-009",
-      "title": "Đề thi cuối kì Giải tích 1 - HUS - K66 - KHDL - 2021 2022",
-      "subject": "toan",
-      "level": "daihoc",
-      "category": "de-thi",
-      "slug": "de-thi-cuoi-ki-giai-tich-1-hus-k66-khdl-2021-2022",
-      "driveId": "1F2UzBwVQeINehfzCJ2wn0K-d2ctB1wQT",
-      "description": "Đề thi cuối kì",
-      "tags": [
-        "giai-tich",
-        "khdl",
-        "de-thi-cuoi-ki",
-        "hus"
-      ],
-      "fileSize": "120.5 KB",
-      "pages": 1,
-      "uploadDate": "30/12/2025",
-      "author": "HUS",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1F2UzBwVQeINehfzCJ2wn0K-d2ctB1wQT&sz=w800"
-    },
-    {
-      "id": "doc-010",
-      "title": "Đề thi cuối kì Giải tích 1 - HUS - K67 - KHMT&TT - 2022 2023",
-      "subject": "toan",
-      "level": "daihoc",
-      "category": "giai-chi-tiet",
-      "slug": "de-thi-cuoi-ki-giai-tich-1-hus-k67-khmttt-2022-2023",
-      "driveId": "1PwRH323Ou7aAomFblP3OSR2eobyNaXxk",
-      "description": "Đề thi cuối kì (Có lời giải)",
-      "tags": [
-        "giai-tich",
-        "dai-hoc",
-        "co-loi-giai",
-        "khmt",
-        "khdl",
-        "dap-an"
-      ],
-      "fileSize": "122.9 KB",
-      "pages": 2,
-      "uploadDate": "30/12/2025",
-      "author": "HUS",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1PwRH323Ou7aAomFblP3OSR2eobyNaXxk&sz=w800"
+      "thumbnail": "https://drive.google.com/thumbnail?id=1qdMH2Ou4av_2u8za7RC3YsXaaepmTmSr&sz=w800",
+      "previewPath": "hoc-lieu/doc/?id=doc-008"
     },
     {
       "id": "doc-011",
@@ -232,33 +155,8 @@
       "pages": 1,
       "uploadDate": "2/1/2026",
       "author": "Bùi Quang Chiến",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1RdDEPdQlpGO273n2F25o5Y467JrN5jgt&sz=w800"
-    },
-    {
-      "id": "doc-012",
-      "title": "Bài giảng Xác Suất Thống Kê (HUST) - Nguyễn Thị Thu Thuỷ",
-      "subject": "toan",
-      "level": "daihoc",
-      "category": "ly-thuyet",
-      "slug": "bai-giang-xac-suat-thong-ke-hust-nguyen-thi-thu-thuy",
-      "driveId": "1Swif7b9rkz4YQlQozhLfXsXIdFrL1Df2",
-      "description": "Bài giảng học phần Xác suất thống kê (MI2020) dành cho sinh viên đại học chính quy (không chuyên Toán Tin) Trường Đại học Bách khoa Hà Nội, biên soạn theo đề cương chi tiết, gồm 30 tiết lý thuyết và 30 tiết bài tập.",
-      "tags": [
-        "dai-hoc",
-        "xac-suat-thong-ke",
-        "xstk",
-        "hust",
-        "ly-thuyet",
-        "bai-giang",
-        "bach-khoa",
-        "daihoc",
-        "toan"
-      ],
-      "fileSize": "2.1 MB",
-      "pages": 194,
-      "uploadDate": "2/1/2026",
-      "author": "Nguyễn Thị Thu Thuỷ",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1Swif7b9rkz4YQlQozhLfXsXIdFrL1Df2&sz=w800"
+      "thumbnail": "https://drive.google.com/thumbnail?id=1RdDEPdQlpGO273n2F25o5Y467JrN5jgt&sz=w800",
+      "previewPath": "hoc-lieu/doc/?id=doc-011"
     },
     {
       "id": "doc-013",
@@ -279,7 +177,8 @@
       "pages": 64,
       "uploadDate": "18/11/2026",
       "author": "Bùi Quang Chiến (Brave 9)",
-      "thumbnail": "https://drive.google.com/thumbnail?id=16XkKCrHCWNglwFJuBojbFYKuhg4MhU76&sz=w800"
+      "thumbnail": "https://drive.google.com/thumbnail?id=16XkKCrHCWNglwFJuBojbFYKuhg4MhU76&sz=w800",
+      "previewPath": "hoc-lieu/doc/?id=doc-013"
     },
     {
       "id": "doc-014",
@@ -323,7 +222,8 @@
       "pages": 71,
       "uploadDate": "18/11/2026",
       "author": "Bùi Quang Chiến (@brave._.9)",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1FVLyrCNe6QnchZhFkD64_qHxbCzLgtxQ&sz=w801"
+      "thumbnail": "https://drive.google.com/thumbnail?id=1FVLyrCNe6QnchZhFkD64_qHxbCzLgtxQ&sz=w801",
+      "previewPath": "hoc-lieu/doc/?id=doc-015"
     },
     {
       "id": "doc-016",
@@ -340,10 +240,11 @@
         "cong-thuc-tinh-nhanh"
       ],
       "fileSize": "221.3 KB",
-      "pages": 30,
+      "pages": 53,
       "uploadDate": "25/5/2026",
       "author": "Bùi Quang Chiến",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1uVNTIulSv3XiYMBoyl1sk9q8IAkM34hL&sz=w800"
+      "thumbnail": "https://drive.google.com/thumbnail?id=1uVNTIulSv3XiYMBoyl1sk9q8IAkM34hL&sz=w800",
+      "previewPath": "hoc-lieu/doc/?id=doc-016"
     },
     {
       "id": "doc-017",
@@ -361,7 +262,8 @@
       "pages": 5,
       "uploadDate": "8/6/2026",
       "author": "Bùi Quang Chiến (brave._.9)",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1Rvw2XPgwysOs9yjQ7EjWs3HopSyFiSkU&sz=w800"
+      "thumbnail": "https://drive.google.com/thumbnail?id=1Rvw2XPgwysOs9yjQ7EjWs3HopSyFiSkU&sz=w800",
+      "previewPath": "hoc-lieu/doc/?id=doc-017"
     },
     {
       "id": "doc-018",
@@ -385,7 +287,8 @@
       "pages": 476,
       "uploadDate": "18/11/2026",
       "author": "Bùi Quang Chiến (@brave._.9)",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1tM-dD9MhzQx_WIJwZIuxonhTHeBsBQYX&sz=w800"
+      "thumbnail": "https://drive.google.com/thumbnail?id=1tM-dD9MhzQx_WIJwZIuxonhTHeBsBQYX&sz=w800",
+      "previewPath": "hoc-lieu/doc/?id=doc-018"
     }
   ],
   "metadata": {
